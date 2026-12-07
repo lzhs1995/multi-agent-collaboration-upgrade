@@ -8,6 +8,16 @@
 
 **先從離線規劃器開始。** 本程式樹整合歷史規劃器與實驗性的 Codex／Claude 啟動、有限範圍 TASK 詢問及接續路徑。下方巢狀架構是目標工作流程，不代表此分支已實現全部能力。正式實驗驗收仍為 **業務 0/33、配對比較 0/15**；尚未證明原生多 Agent 協作的實際提速。
 
+## 示範
+
+<a href="https://youtu.be/wdnxgLSzQDc"><img src="https://i.ytimg.com/vi/wdnxgLSzQDc/maxresdefault.jpg" alt="交接要有證據" width="400"></a>
+<br><sub>English / 繁體中文字幕 · 合成夾具</sub>
+
+- [交接要有證據（0:30）](https://youtu.be/wdnxgLSzQDc)
+- [六項離線傳輸測試（3:03）](https://youtu.be/TQ26dOofnvs)
+
+兩支影片錄自穩定版倉庫 [lzhs1995/multi-agent-collaboration](https://github.com/lzhs1995/multi-agent-collaboration)，本沙盒已驗證的部分已併入該倉庫。影片未展示僅存在於本封存程式樹的程式碼。
+
 ## 執行離線範例
 
 需要 Python 3.10 以上及 shell。這個範例不需要帳號、API Key、執行中的 Agent、cmux 或 Herdr。
