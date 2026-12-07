@@ -10,6 +10,16 @@ Reusable collaboration rules, an offline dependency planner and experimental TAS
 
 **Start with the offline planner.** This source tree combines the historical planner with experimental Codex/Claude startup, scoped TASK inquiries and continuity routes. The nested architecture below is a target workflow, not a claim that this branch already implements it. Formal experimental acceptance remains **0/33 business runs and 0/15 paired comparisons**; native collaboration speedup has not been demonstrated.
 
+## Demo
+
+<a href="https://youtu.be/wdnxgLSzQDc"><img src="https://i.ytimg.com/vi/wdnxgLSzQDc/maxresdefault.jpg" alt="Handoffs with evidence" width="400"></a>
+<br><sub>English / 繁體中文 captions · synthetic fixtures</sub>
+
+- [Handoffs with evidence (0:30)](https://youtu.be/wdnxgLSzQDc)
+- [Six offline transport tests (3:03)](https://youtu.be/TQ26dOofnvs)
+
+Both videos were recorded from the stable repository [lzhs1995/multi-agent-collaboration](https://github.com/lzhs1995/multi-agent-collaboration), which now holds the validated parts of this sandbox. They do not demonstrate code that exists only in this archived tree.
+
 ## Try the offline planner
 
 Requires Python 3.10+ and a shell. No account, API key, running agent, cmux or Herdr is needed for this example.
